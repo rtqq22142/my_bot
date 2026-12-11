@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Візитка мого проєкту на рік: космос. Гра, Telegram-бот, сайт і застосунок на Python.">
+  <title>Мій космос</title>
+  <style>
+    :root {
+      --bg: #0b1026;
+      --fg: #ffd166;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 900px; margin: 0 auto; }
+    h1 { font-size: 2.4rem; margin: 0 0 16px; font-weight: 600; }
+    p { margin: 0 0 12px; max-width: 65ch; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .card {
+      border: 1px solid var(--fg);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.2rem; font-weight: 600; }
+    .card p { margin: 0; font-size: 0.95rem; }
+    a { color: var(--fg); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+    footer { margin-top: 40px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Мій космос</h1>
+    <p>Я учень 10 класу, і моя тема на цей рік — космос. Я вивчаю Python два місяці та хочу показати цю тему у чотирьох форматах. Це моя візитка, де зібрано все, що я створюю.</p>
+
+    <section class="cards" aria-label="Проєкти">
+      <article class="card">
+        <h2>Гра</h2>
+        <p>Космічний аркад: корабель уникає астероїдів і збирає кристали.</p>
+      </article>
+      <article class="card">
+        <h2>Бот</h2>
+        <p>Telegram-бот «Космічний довідник» про планети та положення МКС.</p>
+        <p><a href="https://t.me/ВАШ_БОТ">Відкрити бота в Telegram</a></p>
+      </article>
+      <article class="card">
+        <h2>Сайт</h2>
+        <p>Ця сторінка-візитка з описом теми та посиланнями.</p>
+      </article>
+      <article class="card">
+        <h2>Застосунок</h2>
+        <p>Консольна програма з даними про планету та питаннями для вікторини.</p>
+      </article>
+    </section>
+
+    <footer>
+      <p>Проєкт створено на Python. Тут не збираються особисті дані.</p>
+    </footer>
+  </main>
+</body>
+</html>
